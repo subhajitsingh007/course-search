@@ -24,7 +24,7 @@ public class DataLoader {
         if (courseRepository.count() == 0) {
             InputStream inputStream = getClass().getResourceAsStream("/sample-courses.json");
 
-            // ✅ Register support for Java 8 date/time types
+            //  Register support for Java 8 date/time types
             objectMapper.registerModule(new JavaTimeModule());
 
             List<CourseDocument> courses = objectMapper.readValue(
@@ -33,7 +33,7 @@ public class DataLoader {
             );
 
             courseRepository.saveAll(courses);
-            System.out.println("✅ Sample courses indexed successfully!");
+            System.out.println("Sample courses indexed successfully!");
         }
     }
 }

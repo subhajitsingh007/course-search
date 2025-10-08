@@ -15,7 +15,7 @@ public class ElasticConfigTest implements CommandLineRunner {
     @Override
     public void run(String... args) throws Exception {
         InfoResponse info = elasticsearchClient.info();
-        System.out.println("✅ Connected to Elasticsearch cluster: " + info.clusterName());
+        System.out.println(" Connected to Elasticsearch cluster: " + info.clusterName());
         System.out.println("📦 Elasticsearch version: " + info.version().number());
     }
 }
