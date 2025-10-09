@@ -90,8 +90,8 @@ Then run: docker-compose up -d
 Check if Elasticsearch is running: curl http://localhost:9200
 You should see a JSON response with cluster info.
 
-
-Step 2: Build and Run the Spring Boot Application
+---
+##Step 2: Build and Run the Spring Boot Application
 
 Build the project using Maven: mvn clean package
 Then run the application:mvn spring-boot:run
@@ -102,8 +102,8 @@ By default, the app runs on:
 http://localhost:8080
 
 
-
-Step 3: Populate the Elasticsearch Index with Sample Data
+---
+##Step 3: Populate the Elasticsearch Index with Sample Data
 
 You can insert sample course data using this cURL command:
 
@@ -117,8 +117,8 @@ curl -X POST "http://localhost:9200/courses/_doc" \
   "minAge": 16
 }'
 
-
-Step 4: API Endpoints and Examples
+---
+##Step 4: API Endpoints and Examples
 1️⃣ Search Courses
 
 GET /api/search
@@ -139,7 +139,8 @@ Example Response:
 ]
 ```
 
-Step 5: Verify Search Functionality
+---
+##Step 5: Verify Search Functionality
 
 Try different combinations of:
 
@@ -153,8 +154,8 @@ minAge, maxAge
 
 Sorting (sortBy=title&order=desc)
 
-
-Step 6: Stop Containers and Cleanup
+---
+##Step 6: Stop Containers and Cleanup
 
 When done:
 
