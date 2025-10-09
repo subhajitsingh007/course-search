@@ -33,26 +33,28 @@ Before running this project, make sure you have:
 
 ## 📁 Project Structure
 
+```
 course-search/
 │
 ├── src/
-│ └── main/
-│ ├── java/
-│ │ └── com/example/coursesearch/
-│ │ ├── controller/
-│ │ │ └── CourseSearchController.java
-│ │ ├── model/
-│ │ │ └── CourseDocument.java
-│ │ ├── service/
-│ │ │ └── CourseSearchService.java
-│ │ └── CourseSearchApplication.java
-│ │
-│ └── resources/
-│ ├── application.properties
-│ └── sample-courses.json
+│   └── main/
+│       ├── java/
+│       │   └── com/example/coursesearch/
+│       │       ├── controller/
+│       │       │   └── CourseSearchController.java
+│       │       ├── model/
+│       │       │   └── CourseDocument.java
+│       │       ├── service/
+│       │       │   └── CourseSearchService.java
+│       │       └── CourseSearchApplication.java
+│       │
+│       └── resources/
+│           ├── application.properties
+│           └── sample-courses.json
 │
 ├── docker-compose.yml
 └── README.md
+```
 
 
 
