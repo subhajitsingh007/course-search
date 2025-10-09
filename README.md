@@ -31,21 +31,31 @@ Before running this project, make sure you have:
 ---
 
 
-📁 Project Structure:
+## 📁 Project Structure
+
 course-search/
-├── src/main/java/com/example/coursesearch/
-│   ├── controller/
-│   │   └── CourseSearchController.java
-│   ├── model/
-│   │   └── CourseDocument.java
-│   ├── service/
-│   │   └── CourseSearchService.java
-│   └── CourseSearchApplication.java
-├── src/main/resources/
-│   ├── application.properties
-│   └── sample-courses.json
+│
+├── src/
+│ └── main/
+│ ├── java/
+│ │ └── com/example/coursesearch/
+│ │ ├── controller/
+│ │ │ └── CourseSearchController.java
+│ │ ├── model/
+│ │ │ └── CourseDocument.java
+│ │ ├── service/
+│ │ │ └── CourseSearchService.java
+│ │ └── CourseSearchApplication.java
+│ │
+│ └── resources/
+│ ├── application.properties
+│ └── sample-courses.json
+│
 ├── docker-compose.yml
 └── README.md
+
+
+
 
 
 
