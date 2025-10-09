@@ -30,6 +30,26 @@ Before running this project, make sure you have:
 
 ---
 
+
+📁 Project Structure:
+course-search/
+├── src/main/java/com/example/coursesearch/
+│   ├── controller/
+│   │   └── CourseSearchController.java
+│   ├── model/
+│   │   └── CourseDocument.java
+│   ├── service/
+│   │   └── CourseSearchService.java
+│   └── CourseSearchApplication.java
+├── src/main/resources/
+│   ├── application.properties
+│   └── sample-courses.json
+├── docker-compose.yml
+└── README.md
+
+
+
+
 ## 🐳 Step 1: Launch Elasticsearch using Docker Compose
 
 Create a file named **`docker-compose.yml`** in the project root with the following content:
